@@ -1,0 +1,170 @@
+
+/* Navbar Header */
+
+.navbar {
+  position: relative;
+  z-index: 50;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px 24px;
+}
+
+/* Logo and Brand */
+
+.navbar-brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.navbar-logo {
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 12px;
+  color: #506f94;
+  background-color: #dce8f5;
+  transition: background-color 0.3s ease;
+}
+
+.navbar-brand:hover .navbar-logo {
+  background-color: #c8daee;
+}
+
+.navbar-name {
+  color: #35475c;
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: -0.025em;
+}
+
+.navbar-name span {
+  color: #6386ad;
+}
+
+/* Menu Button */
+
+.navbar-menu-button {
+  width: 44px;
+  height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #cbd9e8;
+  border-radius: 12px;
+  color: #506f94;
+  background-color: rgba(255, 255, 255, 0.8);
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.navbar-menu-button:hover {
+  background-color: #dce8f5;
+  border-color: #9bb5d1;
+}
+
+/* Outside Click Overlay */
+
+.navbar-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 40;
+}
+
+/* Floating Popup */
+
+.navbar-popup {
+  position: absolute;
+  top: 78px;
+  right: 24px;
+  z-index: 50;
+  width: 256px;
+  padding: 12px;
+  border: 1px solid #dce5ef;
+  border-radius: 16px;
+  background-color: #ffffff;
+  box-shadow: 0 15px 35px rgba(53, 71, 92, 0.1);
+}
+
+/* Popup Heading */
+
+.navbar-popup-heading {
+  padding: 12px;
+  color: #91a3b8;
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+}
+
+/* Navigation Links */
+
+.navbar-links {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.navbar-link {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 16px;
+  border-radius: 12px;
+  color: #53677e;
+  font-weight: 400;
+  text-decoration: none;
+  transition: all 0.2s ease;
+}
+
+.navbar-link:hover {
+  background-color: #f1f5fa;
+}
+
+.navbar-link.active {
+  color: #456b95;
+  background-color: #e7eff8;
+  font-weight: 600;
+}
+
+/* Popup Footer */
+
+.navbar-popup-footer {
+  margin-top: 8px;
+  padding: 12px 12px 4px;
+  border-top: 1px solid #edf1f6;
+}
+
+.navbar-popup-footer p {
+  color: #91a3b8;
+  font-size: 12px;
+}
+
+/* Responsive Design */
+
+@media (min-width: 768px) {
+  .navbar {
+    padding: 20px 56px;
+  }
+
+  .navbar-popup {
+    right: 56px;
+  }
+}
+
+@media (max-width: 380px) {
+  .navbar {
+    padding: 16px;
+  }
+
+  .navbar-popup {
+    right: 16px;
+    width: min(256px, calc(100vw - 32px));
+  }
+}
