@@ -61,7 +61,7 @@ const projects = [
       'CSS',
       'JavaScript',
     ],
-    github: 'https://github.com/itiswhatitis-sys/dies_v1',
+    github: 'https://github.com/Lokesh0256/personal-portfolio',
   },
       {
     id: 4,
